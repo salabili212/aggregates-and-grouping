@@ -27,3 +27,9 @@ You can answer this query by only looking at the Products table.*/
 SELECT SupplierID, COUNT(*) AS ProductCount
 FROM products
 GROUP BY SupplierID;
+
+
+#7
+SELECT CategoryID, AVG(UnitPrice) AS AveragePrice
+FROM products
+GROUP BY CategoryID;
