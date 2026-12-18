@@ -18,7 +18,7 @@ from products;
 select AVG(UnitPrice)
 from products;
 
-/*5. What is the price of the most expensive item that Northwind sells?   */
+/*5. What is the price of the mmost expensive item that Northwind sells?   */
 select MAX(UnitPrice)
 From products;
 
