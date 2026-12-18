@@ -33,3 +33,9 @@ GROUP BY SupplierID;
 SELECT CategoryID, AVG(UnitPrice) AS AveragePrice
 FROM products
 GROUP BY CategoryID;
+
+#8
+SELECT SupplierID, COUNT(*) AS ProductCount
+FROM products
+GROUP BY SupplierID
+HAVING COUNT(*) >= 5;
